@@ -1,0 +1,45 @@
+/* Ember Clash — page chrome around the canvas. The game itself is drawn
+   on the canvas; this file only centers it on a dark page and keeps the
+   control hint readable. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #120a1e;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  aspect-ratio: 16 / 9;
+  display: block;
+  touch-action: none;
+  box-shadow: 0 0 60px rgba(229, 72, 77, 0.25), 0 0 24px rgba(0, 0, 0, 0.6);
+  border-radius: 6px;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.hint {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.62);
+  font: 500 14px/1.4 system-ui, sans-serif;
+  text-align: center;
+}

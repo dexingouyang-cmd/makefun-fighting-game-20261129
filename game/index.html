@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Ember Clash: Kestrel and Brine fight on a rooftop at dusk. Player one uses A D W S F G R T, player two uses the arrow keys K L I O."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p class="hint">P1 Kestrel — A/D move · W jump · S block · F jab · G kick · R uppercut · T surge &nbsp;|&nbsp; P2 Brine — ←/→ move · ↑ jump · ↓ block · K jab · L kick · I uppercut · O surge</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
